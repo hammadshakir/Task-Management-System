@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Hammad",
+      "email": "hammad@example.com",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Ali",
+      "email": "ali@example.com",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "Sara",
+      "email": "sara@example.com",
+      "role": "user"
+    },
+    {
+      "id": 4,
+      "name": "Usman",
+      "email": "usman@example.com",
+      "role": "user"
+    },
+    {
+      "id": 5,
+      "name": "Ayesha",
+      "email": "ayesha@example.com",
+      "role": "user"
+    },
+    {
+      "id": 6,
+      "name": "Ahmed",
+      "email": "ahmed@example.com",
+      "role": "user"
+    },
+    {
+      "id": 7,
+      "name": "Fatima",
+      "email": "fatima@example.com",
+      "role": "user"
+    },
+    {
+      "id": 8,
+      "name": "Zain",
+      "email": "zain@example.com",
+      "role": "user"
+    },
+    {
+      "id": 9,
+      "name": "Hina",
+      "email": "hina@example.com",
+      "role": "user"
+    },
+    {
+      "id": 10,
+      "name": "Bilal",
+      "email": "bilal@example.com",
+      "role": "user"
+    }
+  ]
+}

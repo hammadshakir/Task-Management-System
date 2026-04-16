@@ -1,0 +1,19 @@
+.team-page {
+  padding: 20px;
+}
+
+/* Title */
+.team-title {
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* List spacing */
+.team-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 10px 0;
+}

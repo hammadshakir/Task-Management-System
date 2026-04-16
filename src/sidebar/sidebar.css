@@ -1,0 +1,76 @@
+.main-sidebar{
+    background-color: white;
+    position: sticky;
+    top: 10px;
+    width: 15%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items:start ;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 7px;
+}
+.list{
+    list-style: none;
+}
+.list li {
+    padding: 5px;
+}
+.list li:hover{
+    background-color: lightgrey;
+    cursor: pointer;
+    border-radius: 40px;
+}
+.logo{
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: start;
+    /* align-self: start; */
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.side-option {
+    display: flex;
+    align-items: center;
+}
+.side-option i{
+    color: grey;
+    margin-right: 5px;
+}
+.side-option p{
+    font-size: 14px;
+}
+
+
+.link {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.link.active {
+  background-color: darkorange;
+  color: white;
+  border-radius: 40px;
+}
+.link.active i{
+    color: white
+}
+.logout{
+  padding: 7px;
+  background: grey;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;  
+}
+
+.logout:hover {
+  background: rgb(64, 64, 64);
+}

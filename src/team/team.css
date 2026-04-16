@@ -1,0 +1,12 @@
+.team{
+    background-color: white;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: 10px;
+    margin-top: 15px;
+    padding: 10px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
